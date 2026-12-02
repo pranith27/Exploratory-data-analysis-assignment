@@ -3,18 +3,8 @@
 **Author:** Pranith Varma Pakalapati
 **Course:** CMPE 255, San José State University, Fall 2026
 **Assignment:** Exploratory Data Analysis — Part 1 (manual + auto EDA, data preparation, AutoML with AutoViML) and Part 2 (agentic EDA with an AI data-analysis agent)
-**Due:** Tuesday, December 1, 2026, 23:59 PT
-**Submit in Canvas:** a website URL — submit the GitHub Pages site for this repo (see [Step 4](#4-submit-the-website-url-in-canvas) below). The repo itself is https://github.com/pranith27/Exploratory-data-analysis-assignment
+The repo itself is https://github.com/pranith27/Exploratory-data-analysis-assignment
 
-## Video walkthroughs
-
-Narrated walkthroughs covering the code snippets and the user journey for both parts, in detail. Watch on YouTube:
-
-- Part 1, tabular (Airbnb) — [CMPE 255 EDA Part 1 — NYC Airbnb: EDA, Cleaning, Clustering & AutoViML](https://youtu.be/vA8wZ71DMIs) (9:52)
-- Part 1, time series (household power) — [CMPE 255 EDA Part 1 — Household Power Time Series: EDA, Seasonality & AutoViML](https://youtu.be/gEKh2ZIvkRQ) (11:21)
-- Part 2, agentic EDA (AI Data Science Team) — [CMPE 255 EDA Part 2 — Agentic EDA with AI Data Science Team](https://youtu.be/4rr1mubDIXU) (9:35)
-
-Each video walks through the executed notebook cell by cell: what the code does, what the output shows, and what decision it led to. The Part 2 video additionally walks through the agent user journey: prompt, plan, tool calls, generated code, executed charts, insight, and verification.
 
 ## What this repo is
 
@@ -35,6 +25,16 @@ Key findings in one line each:
 - **Airbnb:** price is driven by where and what kind — Manhattan median $150 vs Bronx $65, entire home/apt $160 vs shared room $45 — while numeric correlations with price are all weak (|r| ≤ 0.08). The 10,052 missing review values are structural: every one belongs to a listing with zero reviews, so 0-fill (not mean-fill) is correct.
 - **Household power:** a strong daily shape (20:00 peak 1.899 kW, 04:00 trough 0.444 kW), weekends heavier than weekdays (1.234 vs 1.036 kW), and December nearly triple August (1.490 vs 0.573 kW). Lag-1 power dominates every feature-selection method; same-hour Global_intensity (r = 0.999) was excluded as leakage.
 - **Agentic EDA:** the supervisor pattern gets to first insight fast and leaves a fully auditable trace, but at L1/L2 (assisted, human-verified) depth — it matched manual findings on shared checks and missed the deeper steps (STL/ADF, geo mapping, AutoML search) that Part 1 covers.
+
+## Video walkthroughs
+
+Narrated walkthroughs covering the code snippets and the user journey for both parts, in detail. Watch on YouTube:
+
+- Part 1, tabular (Airbnb) — [CMPE 255 EDA Part 1 — NYC Airbnb: EDA, Cleaning, Clustering & AutoViML](https://youtu.be/vA8wZ71DMIs) (9:52)
+- Part 1, time series (household power) — [CMPE 255 EDA Part 1 — Household Power Time Series: EDA, Seasonality & AutoViML](https://youtu.be/gEKh2ZIvkRQ) (11:21)
+- Part 2, agentic EDA (AI Data Science Team) — [CMPE 255 EDA Part 2 — Agentic EDA with AI Data Science Team](https://youtu.be/4rr1mubDIXU) (9:35)
+
+Each video walks through the executed notebook cell by cell: what the code does, what the output shows, and what decision it led to. The Part 2 video additionally walks through the agent user journey: prompt, plan, tool calls, generated code, executed charts, insight, and verification.
 
 ## Part 1 — Tabular: NYC Airbnb (`part1-tabular-airbnb/`)
 
