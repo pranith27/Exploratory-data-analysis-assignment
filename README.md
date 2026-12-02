@@ -154,9 +154,6 @@ The Colab links above point at `pranith27/Exploratory-data-analysis-assignment` 
 https://pranith27.github.io/Exploratory-data-analysis-assignment/
 ```
 
-### Step 4 — Submit the website URL in Canvas
-
-Paste the GitHub Pages URL from Step 3 into the Canvas submission for the Exploratory Data Analysis assignment. The site links to both parts, all three notebooks, all reports, and the three walkthrough videos.
 
 ## Sources
 
