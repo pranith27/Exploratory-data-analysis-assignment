@@ -3,16 +3,16 @@
 **Author:** Pranith Varma Pakalapati
 **Course:** CMPE 255, San José State University, Fall 2026
 **Assignment:** Exploratory Data Analysis — Part 1 (manual + auto EDA, data preparation, AutoML with AutoViML) and Part 2 (agentic EDA with an AI data-analysis agent)
-**Due:** Tuesday, November 17, 2026, 23:59 PT
+**Due:** Tuesday, December 1, 2026, 23:59 PT
 **Submit in Canvas:** a website URL — submit the GitHub Pages site for this repo (see [Step 4](#4-submit-the-website-url-in-canvas) below). The repo itself is https://github.com/pranith27/Exploratory-data-analysis-assignment
 
 ## Video walkthroughs
 
-Narrated walkthroughs covering the code snippets and the user journey for both parts, in detail. All three videos are built; YouTube links will be added here once the videos are uploaded:
+Narrated walkthroughs covering the code snippets and the user journey for both parts, in detail. Watch on YouTube:
 
-- Part 1, tabular (Airbnb) — *CMPE 255 EDA Part 1 — NYC Airbnb: EDA, Cleaning, Clustering & AutoViML* (9:52) — YouTube link to be added
-- Part 1, time series (household power) — *CMPE 255 EDA Part 1 — Household Power Time Series: EDA, Seasonality & AutoViML* (11:21) — YouTube link to be added
-- Part 2, agentic EDA (AI Data Science Team) — *CMPE 255 EDA Part 2 — Agentic EDA with AI Data Science Team* (9:35) — YouTube link to be added
+- Part 1, tabular (Airbnb) — [CMPE 255 EDA Part 1 — NYC Airbnb: EDA, Cleaning, Clustering & AutoViML](https://youtu.be/vA8wZ71DMIs) (9:52)
+- Part 1, time series (household power) — [CMPE 255 EDA Part 1 — Household Power Time Series: EDA, Seasonality & AutoViML](https://youtu.be/gEKh2ZIvkRQ) (11:21)
+- Part 2, agentic EDA (AI Data Science Team) — [CMPE 255 EDA Part 2 — Agentic EDA with AI Data Science Team](https://youtu.be/4rr1mubDIXU) (9:35)
 
 Each video walks through the executed notebook cell by cell: what the code does, what the output shows, and what decision it led to. The Part 2 video additionally walks through the agent user journey: prompt, plan, tool calls, generated code, executed charts, insight, and verification.
 
